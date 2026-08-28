@@ -1,0 +1,6 @@
+{
+  "name": "Data Chat Hub & Executive Analytics",
+  "description": "Data chat hub for conversational analytics, AI executive insights, deep-dive tables, intuitive charts, and standalone offline HTML report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
